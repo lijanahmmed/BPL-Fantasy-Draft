@@ -7,9 +7,7 @@ import { ToastContainer, toast } from 'react-toastify';
 
 
 const Button = ({active, handleActive, addActive}) => {
-
     const [selected, setSelected] = useState([]);
-
     const [balance, setBalance] = useState(0);
 
     const claimCoin = () =>{
@@ -66,7 +64,7 @@ const Button = ({active, handleActive, addActive}) => {
                 </div>
             </div>
             <div className="flex">
-                <button onClick={() => handleActive(true)} className={`${active? "btn border p-3 bg-yellow-300 font-bold rounded-lg": "btn border p-3 rounded-lg"}`}>Avaiable</button>
+                <button onClick={() => handleActive(true)} className={`${active? "btn border p-3 bg-yellow-300 font-bold rounded-lg": "btn border p-3 rounded-lg"}`}>Available</button>
                 <button onClick={() => handleActive(false)} className={`${active? "btn border p-3 rounded-lg" :"btn border p-3 bg-yellow-300 font-bold  rounded-lg"}`}>Selected ({selected.length})</button>
             </div>
             </div>
