@@ -30,4 +30,4 @@ These features keep the app engaging, allowing users to strategize, manage resou
 
 ## Live Link
 
-[https://bpl-fantasy-draft-pro-a7test.netlify.app/](https://bpl-fantasy-draft-pro-a7test.netlify.app/)
+[https://bpl-fantasy-draft-web.netlify.app/](https://bpl-fantasy-draft-web.netlify.app/)
